@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Ghaith Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <span class="logo" id="nav-name">Loading...</span>
+    <div class="links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+        <button id="toggle-btn" onclick="toggleDark()">Dark Mode</button>
+    </div>
+</nav>
+
+<section id="home">
+    <span class="role" id="role">Loading...</span>
+    <h1><span id="first-name">Ghaith</span> <span style="color:#e86c3a" id="last-name">Al-Mutairi</span></h1>
+    <p id="summary">Loading...</p>
+    <span class="badge">GPA: <span id="gpa">...</span></span>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p id="about-text">Loading...</p>
+    <p id="university">Loading...</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <p>Technical</p>
+    <div id="technical-skills"></div>
+    <p>Soft Skills</p>
+    <div id="soft-skills"></div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div id="projects-list"></div>
+</section>
+
+<section id="certificates">
+    <h2>Certificates</h2>
+    <ul id="cert-list"></ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <span id="email">Loading...</span></p>
+    <p>Phone: <span id="phone">Loading...</span></p>
+    <p>Location: <span id="location">Loading...</span></p>
+    <form id="contact-form">
+        <input type="text" id="fname" placeholder="Your Name">
+        <input type="email" id="femail" placeholder="Your Email">
+        <textarea id="fmessage" placeholder="Your Message" rows="4"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

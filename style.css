@@ -1,0 +1,85 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: Arial, sans-serif; background: #eef0f4; color: #1a1a2e;background-color: antiquewhite; }
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2.5rem;
+    background: #1a1a2e;
+    position: sticky;
+    top: 0;
+}
+nav .logo { color: #fff; font-size: 20px; font-weight: bold; letter-spacing: 1px; white-space: nowrap; }
+nav .links { display: flex; align-items: center; flex-wrap: wrap; gap: 0.25rem; }
+nav .links a { margin-left: 1.5rem; text-decoration: none; color: #ccc; font-size: 14px; transition: color 0.3s; }
+nav .links a:hover { color: #e86c3a; }
+
+#toggle-btn { margin-left: 1.5rem; padding: 5px 14px; border: 1px solid #ccc; border-radius: 20px; background: transparent; color: #ccc; font-size: 13px; cursor: pointer; transition: all 0.3s; }
+#toggle-btn:hover { background: #e86c3a; color: #fff; border-color: #e86c3a; }
+
+section {
+    max-width: 860px;
+    margin: 2rem auto;
+    background: #fff;
+    border-radius: 14px;
+    padding: 2rem 2.5rem;
+    transition: box-shadow 0.3s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+section:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.1); }
+
+h1 { font-size: 38px; font-weight: bold; margin: 0.25rem 0; }
+h2 { font-size: 20px; margin-bottom: 1.25rem; border-left: 4px solid #e86c3a; padding-left: 10px; }
+
+.role { color: #3a7bd5; font-size: 14px; font-family: monospace; display: block; margin-bottom: 0.5rem; }
+#summary { color: #666; font-size: 14px; line-height: 1.8; margin: 0.75rem 0; }
+.badge { background: #E1F5EE; color: #0F6E56; padding: 6px 16px; border-radius: 20px; font-size: 13px; display: inline-block; transition: background 0.3s; }
+.badge:hover { background: #b2e8d4; }
+
+#about-text { color: #666; font-size: 14px; line-height: 1.8; }
+#university { color: #3a7bd5; font-size: 13px; margin-top: 0.5rem; }
+
+#technical-skills, #soft-skills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1rem; }
+.skill { background: #f4f4f4; border: 1px solid #e0e0e0; padding: 6px 16px; border-radius: 20px; font-size: 13px; transition: all 0.25s; cursor: default; }
+.skill:hover { background: #1a1a2e; color: #fff; transform: translateY(-2px); }
+
+section p { font-size: 13px; color: #888; margin-bottom: 8px; }
+
+#projects-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.card { background: #f9f9f9; border-radius: 12px; padding: 1.25rem; border: 1px solid #eee; transition: all 0.3s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.1); border-color: #e86c3a; }
+.card h3 { font-size: 15px; margin-bottom: 8px; color: #1a1a2e; }
+.card p { font-size: 13px; color: #777; }
+
+#cert-list { padding-left: 1.25rem; }
+#cert-list li { margin-bottom: 10px; font-size: 14px; color: #444; transition: color 0.3s; cursor: default; }
+#cert-list li:hover { color: #e86c3a; }
+
+#contact p { font-size: 14px; margin-bottom: 10px; color: #555; }
+#contact span { color: #3a7bd5; transition: color 0.3s; }
+#contact span:hover { color: #e86c3a; }
+
+#contact-form { margin-top: 1.25rem; display: flex; flex-direction: column; gap: 10px; }
+#contact-form input, #contact-form textarea { padding: 10px 14px; border: 1px solid #ddd; border-radius: 8px; font-size: 14px; outline: none; transition: border-color 0.3s; background: #fafafa; }
+#contact-form input:focus, #contact-form textarea:focus { border-color: #e86c3a; background: #fff; }
+#contact-form button { padding: 11px; background: #1a1a2e; color: #fff; border: none; border-radius: 8px; font-size: 14px; cursor: pointer; transition: background 0.3s; }
+#contact-form button:hover { background: #e86c3a; }
+
+body.dark { background: #111; color: #eee; }
+body.dark nav { background: #000; }
+body.dark section { background: #1e1e1e; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
+body.dark .skill { background: #2a2a2a; border-color: #444; color: #eee; }
+body.dark .card { background: #2a2a2a; border-color: #444; }
+body.dark .card h3 { color: #eee; }
+body.dark #contact-form input, body.dark #contact-form textarea { background: #2a2a2a; border-color: #444; color: #eee; }
+body.dark #contact-form button { background: #e86c3a; }
+
+@media (max-width: 600px) {
+    nav { flex-direction: column; gap: 0.75rem; padding: 1rem; }
+    section { margin: 1rem; padding: 1.25rem; }
+    h1 { font-size: 28px; }
+}
+
+section { scroll-margin-top: 70px; }
